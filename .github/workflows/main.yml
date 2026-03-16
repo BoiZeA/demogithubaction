@@ -1,0 +1,17 @@
+name: Trương Hải Nam 
+on: 
+  push:
+    branches: ["main"]
+jobs:
+  read_file:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Step 1 - Hello
+        run: echo "Hello Hutech"
+
+      - name: Step 2 - Copy code
+        uses: actions/checkout@v6
+
+      - name: Step 3 - Read file
+        run: cat README.md
